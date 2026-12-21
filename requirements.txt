@@ -1,0 +1,17 @@
+pandas
+numpy
+pyarrow
+matplotlib
+seaborn
+plotly
+nbformat
+ipywidgets
+scipy
+statsmodels
+scikit-learn
+nltk
+transformers
+torch
+sentencepiece
+protobuf
+kagglehub
